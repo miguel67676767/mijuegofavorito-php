@@ -1,7 +1,7 @@
-# MiProyecto
+# NuestroProyecto
 
 Proyecto desarrollado conjuntamente.
 
 ## Integrantes
-- miguel
-- alejandro
+- Miguel
+- Alejandro
